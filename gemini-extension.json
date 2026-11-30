@@ -1,0 +1,10 @@
+{
+  "name": "postbook",
+  "version": "1.0.0",
+  "description": "Send articles, PDFs and AI answers to your Kindle as ebooks.",
+  "mcpServers": {
+    "postbook": {
+      "httpUrl": "https://postbook.app/mcp"
+    }
+  }
+}
