@@ -4,6 +4,8 @@
 
 **Send articles, PDFs and AI answers to your Kindle as ebooks.**
 
+[![Postbook MCP connector](https://glama.ai/mcp/connectors/app.postbook/postbook/badges/score.svg)](https://glama.ai/mcp/connectors/app.postbook/postbook)
+
 Postbook is a remote MCP server. Connect it to your AI assistant once, then ask it to send an article, a post or thread, a PDF or its own answer to your Kindle. Postbook makes a proper ebook, with a cover and a contents page, and emails it to your Kindle.
 
 ```
